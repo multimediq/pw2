@@ -1,6 +1,6 @@
 <?php
 
-
+//vchgjvghj
 function getPDO() {
     $host = 'ftp.antrob.eu';
     $db   = 'u506280443_edualmDB';
